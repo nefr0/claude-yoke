@@ -244,3 +244,9 @@ CLI, so tools, MCP servers, permissions and session files are exactly Claude
 Code's.
 
 **Which platforms?** Anywhere Python and Textual run — Windows, macOS and Linux.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
